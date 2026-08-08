@@ -1,25 +1,47 @@
 <div align="center">
 
-# Hi, I'm Nishal Sachin 👋
+# NISHAL SACHIN
 
-### Electronics Engineering Student • VLSI • RTL • Verilog • FPGA
+### Electronics Engineering | VLSI | RTL Design | Verilog | FPGA
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=1000&color=00F7FF&center=true&vCenter=true&width=650&lines=Electronics+Engineering+Student;VLSI+%26+RTL+Enthusiast;Learning+Verilog+%26+FPGA;Building+My+Engineering+Portfolio" alt="Typing SVG"/>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=20&duration=3000&pause=800&color=58A6FF&center=true&vCenter=true&width=700&lines=Learning+VLSI+Design;Writing+RTL+with+Verilog;Exploring+FPGA+Development;Building+Every+Day" />
 
 <br>
 
-<img src="https://komarev.com/ghpvc/?username=nishalsachin831-svg&style=for-the-badge&color=blueviolet" alt="Profile Views"/>
+[GitHub](https://github.com/nishalsachin831-svg)
 
 </div>
 
 ---
 
-## 👨‍💻 About Me
+## About
+
+Electronics Engineering student focused on digital hardware and VLSI.
+
+Currently working on:
+
+- Verilog HDL
+- RTL Design
+- Digital Logic
+- FPGA
+- Logic Synthesis
+- Physical Design
+- Linux
+
+My current goal is to build a strong foundation in RTL and VLSI design through consistent daily practice.
+
+---
+
+## Daily Progress
+
+I use GitHub to document my learning and development.
 
 ```text
-🎓 Electronics Engineering Student
-⚡ Interested in VLSI & Digital Design
-💻 Learning Verilog and RTL Design
-🧩 Exploring FPGA and VLSI workflows
-🐧 Linux User
-🚀 Building my technical portfolio
+VLSI
+├── Digital Design
+├── Verilog
+├── RTL
+├── Simulation
+├── Synthesis
+├── FPGA
+└── Physical Design
