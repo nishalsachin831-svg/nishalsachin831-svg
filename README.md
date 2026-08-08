@@ -1,47 +1,32 @@
-<div align="center">
+# Hi 👋, I'm Nishal Sachin
 
-# NISHAL SACHIN
+### Electronics Engineering Student | VLSI | RTL | Verilog | Linux
 
-### Electronics Engineering | VLSI | RTL Design | Verilog | FPGA
+<p align="left"> <img src="https://komarev.com/ghpvc/?username=nishalsachin831-svg&label=Profile views&color=0e75b6&style=flat" alt="nishalsachin831-svg" /> </p>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=20&duration=3000&pause=800&color=58A6FF&center=true&vCenter=true&width=700&lines=Learning+VLSI+Design;Writing+RTL+with+Verilog;Exploring+FPGA+Development;Building+Every+Day" />
+- 🔭 I'm currently working on **VLSI and RTL design while building my Linux-based development environment**
 
-<br>
+- 🌱 I'm currently learning **Verilog, RTL Design, FPGA, VLSI Design Flow, and Linux**
 
-[GitHub](https://github.com/nishalsachin831-svg)
+- 👯 I'm looking to collaborate on **VLSI, RTL, FPGA, and Linux-based projects**
 
-</div>
+- 🤝 I'm looking for help with **Advanced RTL design, VLSI workflows, and Linux development**
 
----
+- 💬 Ask me about **Linux, Verilog, digital logic, RTL design, and VLSI fundamentals**
 
-## About
+- ⚡ Fun fact **Still learning, still breaking things, still figuring them out.**
 
-Electronics Engineering student focused on digital hardware and VLSI.
+<h3 align="left">Connect with me:</h3>
+<p align="left">
+<a href="https://github.com/nishalsachin831-svg" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/github.svg" alt="nishalsachin831-svg" height="30" width="40" /></a>
+</p>
 
-Currently working on:
+<h3 align="left">Languages and Tools:</h3>
+<p align="left"> <a href="https://developer.mozilla.org/en-US/docs/Web/c" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=c" alt="c" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/cplusplus" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=cpp" alt="cplusplus" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/git" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=git" alt="git" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/linux" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=linux" alt="linux" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/python" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=py" alt="python" width="40" height="40"/> </a></p>
 
-- Verilog HDL
-- RTL Design
-- Digital Logic
-- FPGA
-- Logic Synthesis
-- Physical Design
-- Linux
+<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=nishalsachin831-svg&show_icons=true&locale=en&layout=compact" alt="nishalsachin831-svg" /></p>
 
-My current goal is to build a strong foundation in RTL and VLSI design through consistent daily practice.
+<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=nishalsachin831-svg&show_icons=true&locale=en" alt="nishalsachin831-svg" /></p>
 
----
+<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=nishalsachin831-svg&" alt="nishalsachin831-svg" /></p>
 
-## Daily Progress
-
-I use GitHub to document my learning and development.
-
-```text
-VLSI
-├── Digital Design
-├── Verilog
-├── RTL
-├── Simulation
-├── Synthesis
-├── FPGA
-└── Physical Design
